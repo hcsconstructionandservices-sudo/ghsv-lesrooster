@@ -4,8 +4,8 @@
     "lessen": [
       {
         "titel": "Agility opbouw parcour",
-        "start": "18:15",
-        "eind": "18:45",
+        "start": "18:30",
+        "eind": "19:00",
         "instructeurs": []
       },
       {
@@ -47,22 +47,22 @@
         ]
       },
       { "titel": "Agility specials",
-        "start": "18:45",
-        "eind": "19:30",
+        "start": "19:00",
+        "eind": "20:00",
         "instructeurs": [
             { "naam": "Marina Tunc", "foto": "marina.jpg" }
         ]
       },
       { "titel": "Agility basis",
-        "start": "19:15",
-        "eind": "20:15",
+        "start": "20:00",
+        "eind": "21:00",
         "instructeurs": [
           { "naam": "Marina Tunc", "foto": "marina.jpg" }
         ]
       },
       { "titel": "Agility expert",
-        "start": "20:15",
-        "eind": "21:15",
+        "start": "19:00",
+        "eind": "20:00",
         "instructeurs": [
           { "naam": "Marina Tunc", "foto": "marina.jpg" }
         ]
